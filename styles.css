@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: #fff8f0;
+  color: #4b2e2e;
+}
+header {
+  background: linear-gradient(to right, #ffb6b9, #fcd5ce, #d5a6bd);
+  text-align: center;
+  padding: 2rem;
+}
+.logo {
+  font-size: 3rem;
+}
+.tagline {
+  font-style: italic;
+  color: #6b4c3b;
+}
+.about, .products, .contact, .gallery, .reviews, .order-form {
+  padding: 2rem;
+  text-align: center;
+}
+.icecream-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.icecream-card {
+  background: #ffe5b4;
+  border: 2px solid #d2691e;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 150px;
+  font-weight: bold;
+}
+.review {
+  background: #fcd5ce;
+  margin: 1rem auto;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 60%;
+}
+form {
+  display: inline-block;
+  text-align: left;
+}
+input, textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+button {
+  background-color: #d2691e;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+}
+footer {
+  background: #d5a6bd;
+  text-align: center;
+  padding: 1rem;
+  color: #fff;
+}
+footer nav a {
+  color: white;
+  margin: 0 0.5rem;
+  text-decoration: none;
+}
